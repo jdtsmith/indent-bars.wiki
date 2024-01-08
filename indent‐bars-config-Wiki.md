@@ -19,3 +19,11 @@ In `use-package` style:
 				      parenthesized_expression subscript)))
   (indent-bars-treesit-ignore-blank-lines-types '("module"))
 ```
+
+## C/C++
+In `use-package` style:
+```emacs-lisp
+:custom
+(indent-bars-treesit-support t)
+(indent-bars-treesit-wrap '((c argument_list parameter_list init_declarator)))
+```
