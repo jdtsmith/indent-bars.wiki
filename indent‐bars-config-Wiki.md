@@ -4,9 +4,9 @@ Include information about tested configurations here.
 
 As of v0.2, indent-bars can use tree-sitter to avoid adding more bars than necessary inside _wrapping_ elements: typically function call/definition argument lists, and other nested structures.  It can also omit styling on "top-level" blank lines in the file, e.g. in the "module" of a python file, and (by default) doesn't descend deeper into strings. 
 
-In v0.5, _scope focus_ was introduced, allowing alternative bar styling within and outside the current "scope".
+In v0.5, _scope focus_ was introduced, allowing alternative bar styling within and outside the current configurable "scope", as determined by tree-sitter.
 
-Include here your validated config using treesitter:
+Include here your validated config using tree-sitter here:
 
 ## Python
 
