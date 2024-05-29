@@ -3,7 +3,6 @@ I wrote this snippet to make the indent-bars follow indentaiton settings from [e
   (use-package editorconfig
     :demand t
     :config
-    (setq editorconfig-trim-whitespaces-mode (if (boundp 'ws-butler-mode) 'ws-butler-mode nil))
     (defun oxcl/update-indent-bars-with-editorconfig (size)
       (when (bound-and-true-p indent-bars-mode)
         (setq indent-bars-spacing-override size)
