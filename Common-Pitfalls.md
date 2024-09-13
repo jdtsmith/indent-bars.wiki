@@ -26,9 +26,9 @@ small collection has been curated below for convenience.
 - [tree-sitter-elisp](https://github.com/Wilfred/tree-sitter-elisp)
 
 ## Start the Parser
-By default, Treesitter doesn't seem to create parsers automatically, even after
+By default, Treesitter doesn't create parsers automatically in non-`*-ts` modes, even after
 the language grammar has been installed. When a treesitter parser is not
-running, setting `indent-bars-treesit-support` will seem to have no effect.
+running, setting `indent-bars-treesit-support` will then seem to have no effect.
 
 This can be fixed by adding a hook for your language mode. For example:
 
