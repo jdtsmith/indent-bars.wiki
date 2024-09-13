@@ -41,4 +41,4 @@ Make sure that any mode-specific indentation configuration is initialized
 *before* calling `(indent-bars-mode)`. If you configure indent widths in a mode
 hook, those configurations may take effect after indent-bars is started. When
 this happens, indent-bars may use the language mode's default indentation
-values.
+values.  One way to ensure this is to use a large `depth` in the call to `add-hook`.  Another is to configure indentation for a mode in the `:custom` section of a `use-package` stanza.
