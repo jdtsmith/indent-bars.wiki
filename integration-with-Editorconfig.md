@@ -1,4 +1,4 @@
-I wrote this snippet to make the indent-bars follow indentaiton settings from [editorconfig](https://github.com/editorconfig/editorconfig-emacs) package.
+I wrote this snippet to make the indent-bars follow indentation settings from [editorconfig](https://github.com/editorconfig/editorconfig-emacs) package.
 ```elisp
   (use-package editorconfig
     :demand t
