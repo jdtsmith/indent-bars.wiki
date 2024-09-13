@@ -2,7 +2,7 @@ If you are having issues getting indent-bars working, you may have encountered
 one of the issues described below.
 
 # Treesitter Issues
-If you have `(setq indent-bars-treesit-support t)`, there may be additional
+If you have `(setq indent-bars-treesit-support t)`, there are additional
 steps you need to take to get treesitter working with indent-bars. This option
 enables integration with treesitter, but unless treesitter is configured
 correctly, it won't provide indent-bars with any additional context.
