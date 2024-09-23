@@ -30,6 +30,15 @@ In `use-package` style:
 (indent-bars-treesit-wrap '((c argument_list parameter_list init_declarator)))
 ```
 
+## Rust
+In `use-package` style:
+```emacs-lisp
+:custom
+(indent-bars-treesit-support t)
+(indent-bars-treesit-wrap '((rust arguments parameters)))
+(indent-bars-treesit-scope '((rust trait_item impl_item macro_definition macro_invocation struct_item enum_item mod_item const_item let_declaration function_item for_expression if_expression loop_expression while_expression match_expression match_arm call_expression token_tree token_tree_pattern token_repetition)))
+```
+
 # Style config
 
 Include styling config, e.g. for main bars and/or tree-sitter _scope-focus_.
