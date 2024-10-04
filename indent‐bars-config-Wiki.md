@@ -13,6 +13,8 @@ Include your validated config using tree-sitter here:
 
 In `use-package` style:
 
+### with TS wrap detection
+
 ```emacs-lisp
   :custom
   (indent-bars-treesit-support t)
@@ -23,7 +25,7 @@ In `use-package` style:
   (indent-bars-treesit-ignore-blank-lines-types '("module"))
 ```
 
-or
+### simple list
 
 ```elisp
   :custom
