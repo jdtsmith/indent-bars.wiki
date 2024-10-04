@@ -40,6 +40,7 @@ In `use-package` style:
 In `use-package` style:
 ```emacs-lisp
 :custom
+(indent-bars-no-descend-lists '(?\[ ?\()) ; prevent {} from being treated like lists!
 (indent-bars-treesit-support t)
 (indent-bars-treesit-wrap '((c argument_list parameter_list init_declarator)))
 ```
