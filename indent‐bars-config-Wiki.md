@@ -1,12 +1,13 @@
-Include information about tested configurations here.
+Include information about tested configurations here.  Please add to the relevant language/mode section.
 
-# tree-sitter config
-
-As of v0.2, indent-bars can use tree-sitter to avoid adding more bars than necessary inside _wrapping_ elements: typically function call/definition argument lists, and other nested structures.  It can also omit styling on "top-level" blank lines in the file, e.g. in the "module" of a python file, and (by default) doesn't descend deeper into strings. 
-
-In v0.5, _scope focus_ was introduced, allowing alternative bar styling within and outside the current configurable "scope", as determined by tree-sitter.
+# Tested config and customization (including tree-sitter)
 
 Include your validated config using tree-sitter here:
+
+
+> [!NOTE]
+> As of v0.2, indent-bars can use tree-sitter to avoid adding more bars than necessary inside _wrapping_ elements: typically function call/definition argument lists, and other nested structures.  It can also omit styling on "top-level" blank lines in the file, e.g. in the "module" of a python file, and (by default) doesn't descend deeper into strings.   In v0.5, _scope focus_ was introduced, allowing alternative bar styling within and outside the current configurable "scope", as determined by tree-sitter.
+
 
 ## Python
 
@@ -19,6 +20,17 @@ In `use-package` style:
 				      list list_comprehension
 				      dictionary dictionary_comprehension
 				      parenthesized_expression subscript)))
+  (indent-bars-treesit-ignore-blank-lines-types '("module"))
+```
+
+or
+
+```elisp
+  :custom
+  (indent-bars-treesit-support t)
+  (indent-bars-no-descend-lists t)
+  (indent-bars-treesit-scope '((python function_definition class_definition for_statement
+				       if_statement with_statement while_statement)))
   (indent-bars-treesit-ignore-blank-lines-types '("module"))
 ```
 
@@ -47,7 +59,3 @@ In `use-package` style:
                                    token_tree token_tree_pattern 
                                    token_repetition)))
 ```
-
-# Style config
-
-Include styling config, e.g. for main bars and/or tree-sitter _scope-focus_.
