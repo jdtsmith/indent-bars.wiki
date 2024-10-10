@@ -25,7 +25,7 @@ In `use-package` style:
   (indent-bars-treesit-ignore-blank-lines-types '("module"))
 ```
 
-### simple list
+### simple list detection, with TS scope
 
 ```elisp
   :custom
