@@ -41,7 +41,7 @@ In `use-package` style:
 ```emacs-lisp
 :custom
 (indent-bars-treesit-support t)
-(indent-bars-treesit-wrap '((c argument_list parameter_list init_declarator)))
+(indent-bars-treesit-wrap '((c argument_list parameter_list init_declarator parenthesized_expression)))
 ; alternative to wrap:
 ; (indent-bars-no-descend-lists '(?\[ ?\()) ; prevent {} from being treated like lists!
 ```
