@@ -63,3 +63,32 @@ In `use-package` style:
                                    token_tree token_tree_pattern 
                                    token_repetition)))
 ```
+
+## Lua
+In `use-package` style:
+```emacs-lisp
+:custom
+(indent-bars-treesit-support t)
+(indent-bars-treesit-wrap '((lua
+                             expression_list function_declaration if_statement
+                             elseif_statement else_statement while_statement for_statement
+                             repeat_statement comment)))
+```
+
+## TOML
+In `use-package` style:
+```emacs-lisp
+:custom
+(indent-bars-treesit-support t)
+(indent-bars-treesit-wrap '((toml
+                             table array comment)))
+```
+
+## YAML
+In `use-package` style:
+```emacs-lisp
+:custom
+(indent-bars-treesit-support t)
+(indent-bars-treesit-wrap '((yaml
+                             block_mapping_pair comment)))
+```
