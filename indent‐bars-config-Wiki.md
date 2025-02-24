@@ -92,3 +92,30 @@ In `use-package` style:
 (indent-bars-treesit-wrap '((yaml
                              block_mapping_pair comment)))
 ```
+
+## Emacs Lisp
+It is possible to use treesit.el parsing capabilities with the emacs-lisp-mode.
+
+To achieve this you can define a function like this:
+```emacs-lisp
+(defun my/treesit-parser-for-lang-mode (lang-mode-symbol)
+    (when (and (treesit-available-p)
+               (treesit-language-available-p lang-mode-symbol))
+      (treesit-parser-create lang-mode-symbol)))
+```
+
+then add it to the mode hook:
+```emacs-lisp
+;; In use-package style:
+:hook
+(emacs-lisp-mode . (lambda () (my/treesit-parser-for-lang-mode 'elisp)))
+```
+and use it in your configuration:
+```emacs-lisp
+:custom
+(indent-bars-treesit-support t)
+(indent-bars-no-descend-lists t)
+(indent-bars-treesit-wrap
+ '((elisp
+    quote special_form function_definition)))
+```
